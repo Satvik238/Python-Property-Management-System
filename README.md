@@ -1,4 +1,4 @@
-🏠 Property Rental Management System (Python)
+ Property Rental Management System (Python)
 
 This project is a Python-based property rental management system built as a terminal/GUI application. It allows users to manage property financial records, including rental income and repair expenses, and generates a financial summary for each property.
 
